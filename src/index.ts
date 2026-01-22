@@ -17,4 +17,4 @@ renderer.root.add(
       Text({ content: "What will you build?", attributes: TextAttributes.DIM }),
     ),
   ),
-);
+);``

@@ -1,15 +1,31 @@
-# core
+# Video Promo
 
-To install dependencies:
+AI-Powered YouTube Promotional content generator
 
-```bash
-bun install
-```
+## Steps
+  
+- Enter Video URL
+- Select AI Model
+- Connects to GitHub Copilot
+- Then throws into the terminal based on the AI Model
+- Gives a set of Commands
+  
+  - /title : Generate title options
+  - /chapters : Generate timestamps
+  - /linkedin : Generate linkedin post
+  - /thumb : Generate thumnail ides
+  - /desc : Generate description
+  - /tweets : Generate tweets
+  - /tags : Generate tags
+  - /news : Generate Newsletter
+  - /full : Generate everything
 
-To run:
+- Utility
+  
+  - /copy : Copy to clipboard
+  - /last : Show last content
+  - /model : Switch model
+  - /clear : Clear screen
+  - /Quit : Exit
 
-```bash
-bun dev
-```
-
-This project was created using `bun create tui`. [create-tui](https://git.new/create-tui) is the easiest way to get started with OpenTUI.
+- Or just type naturally : "more like #3" | "make it shorter" | "add emojis"
